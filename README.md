@@ -13,9 +13,9 @@ Data is stored in `data/db.json`. Delete that file to reset the demo data.
 ## Deploy to Render
 1. Push this project, including `render.yaml`, to the default branch of a GitHub repository.
 2. In Render, choose **New → Blueprint**, connect that repository, and apply the Blueprint.
-3. Render creates one Node web service for both the frontend and API, with the JSON database stored on a persistent disk mounted at `/var/data`.
+3. Render creates one Node web service for both the frontend and API.
 
-The Blueprint uses Render's paid `0.5c-512mb` web-service plan and a 1 GB persistent disk in Singapore. Review the current charges in Render before applying. To enable Gemini, add `GEMINI_API_KEY` in the Render service's environment settings; it is optional.
+The Blueprint uses Render's free web-service plan in Singapore. Its filesystem is ephemeral, so the JSON database and user changes can be lost when the service restarts, sleeps, or redeploys; use this deployment for demos only. For persistent production data, switch to a paid service with a persistent disk or migrate storage to a database. To enable Gemini, add `GEMINI_API_KEY` in the Render service's environment settings; it is optional.
 
 ## Try these
 - "Find all failed payments today" / "Generate last month sales report" / "Find customers who haven't purchased in 90 days"

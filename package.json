@@ -1,0 +1,1 @@
+{"name":"intentflow","version":"1.0.0","description":"Intent-based workflow SaaS","main":"server.js","scripts":{"start":"node server.js","test":"node --test tests/api.test.js"},"engines":{"node":">=18"},"dependencies":{"csv-parse":"^7.0.3","pdf-parse":"1.1.1","xlsx-populate":"^1.21.0"}}

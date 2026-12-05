@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IntentFlow App</title><link rel="stylesheet" href="css/style.css"></head><body>
+<div id="auth"><div class="box card"><a class="logo mb" href="/">Intent<span class="grad">Flow</span></a>
+<h2 id="at">Welcome back</h2><p class="sub" style="text-align:left">Demo: admin@demo.com / demo1234</p>
+<div id="nm" hidden><label>Full name</label><input id="name"><label>Organization</label><input id="org"></div>
+<label>Email</label><input id="email" value="admin@demo.com"><label>Password</label><input id="pw" type="password" value="demo1234">
+<button class="btn p" style="width:100%" id="go">Log in</button><p class="sub" style="margin:14px 0 0;text-align:center"><a href="#" id="sw" style="color:var(--b)">Create an account</a></p></div></div>
+<div class="layout" id="app" hidden><aside class="side"><a class="logo mb" href="/">Intent<span class="grad">Flow</span></a>
+<a data-v="dash">📊 Dashboard</a><a data-v="work">✨ AI Command Center</a><a data-v="monitor">🤖 Agent Monitor</a><a data-v="builder">🧩 Workflow builder</a><a data-v="approvals">✅ Approvals</a><a data-v="rep">📑 Reports</a><a data-v="data">🗂 Data explorer</a><a data-v="hist">📜 History</a><a data-v="team">👥 Team</a><a data-v="bill">💳 Billing</a><a data-v="settings">⚙️ Settings</a><div style="flex:1"></div><p id="who" class="sub" style="text-align:left;font-size:13px"></p><a id="out">⎋ Log out</a></aside>
+<main class="main" id="view"></main><button class="btn p" id="fab">✨ Ask Assistant</button><div id="asst" class="card" hidden><b>Flow Assistant</b><div id="msgs"></div><form id="af" class="row"><input id="aq" placeholder="Ask about your workflows, plan, today…" style="flex:1;margin:0"><button class="btn p sm">Send</button></form></div></div><div id="toast"></div><script src="js/app.js"></script></body></html>
